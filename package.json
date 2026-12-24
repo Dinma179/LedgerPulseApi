@@ -51,7 +51,7 @@
     "evm:quarantine": "node --env-file-if-exists=.env dist/chains/evm/quarantine-cli.js"
   },
   "dependencies": {
-    "@fastify/rate-limit": "^11.2.0",
+    "@fastify/rate-limit": "^11.3.1",
     "@hyperion/protocol": "file:hyperion-protocol-0.1.0.tgz",
     "@stellar/stellar-sdk": "^17.5.0",
     "bullmq": "^6.7.8",
